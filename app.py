@@ -91,11 +91,14 @@ st.markdown("""
         fill: light-dark(#1e293b, #f8fafc) !important;
     }
 
-    /* Hapus ikon/tombol Deploy di pojok kanan atas (menu titik tiga tetap ada) */
+   /* Sembunyikan seluruh toolbar & ikon tambahan Streamlit Cloud di pojok kanan atas */
+    [data-testid="stToolbar"],
+    [data-testid="stToolbarActions"],
     [data-testid="stAppDeployButton"],
     .stAppDeployButton,
     [data-testid="stDeployButton"] {
         display: none !important;
+        visibility: hidden !important;
     }
 
     /* ======================================================================
