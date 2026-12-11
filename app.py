@@ -91,8 +91,7 @@ st.markdown("""
         fill: light-dark(#1e293b, #f8fafc) !important;
     }
 
-   /* Sembunyikan seluruh toolbar & ikon tambahan Streamlit Cloud di pojok kanan atas */
-    [data-testid="stToolbar"],
+   /* Sembunyikan ikon Share, Bintang, Pensil & GitHub (menu titik tiga tetap ada) */
     [data-testid="stToolbarActions"],
     [data-testid="stAppDeployButton"],
     .stAppDeployButton,
